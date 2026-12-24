@@ -1,35 +1,22 @@
 # Betternship Homepage Clone
 
-This project is a clone of the [Betternship](https://betternship.com/) homepage, built with React, TypeScript, and Vite. The user interface was recreated based on a Figma design.
+This React and TypeScript project recreates the [Betternship homepage](https://betternship.com/) from the [Figma design](https://www.figma.com/design/WrRnA8MN2XADF538ie5PFo/Betternship--Copy-?node-id=0-1&p=f&t=NkVeEXnRsCxxOJU6-0).
 
-## Figma Template
+The navigation changes the URL. The [route definitions](src/App.tsx) render the same homepage for each path, including `/companies` and `/interns`.
 
-The design for this project can be found on Figma:
-[Betternship - Figma](https://www.figma.com/design/WrRnA8MN2XADF538ie5PFo/Betternship--Copy-?node-id=0-1&p=f&t=NkVeEXnRsCxxOJU6-0)
+## Run Betternship Homepage Clone locally
 
-## Tech Stack
+Use Node.js 26 and npm. From the repository root, run these commands.
 
-- **Framework:** [React](https://react.dev/)
-- **Build Tool:** [Vite](https://vitejs.dev/)
-- **Language:** [TypeScript](https://www.typescriptlang.org/)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-- **Icons:** [Lucide React](https://lucide.dev/guide/packages/lucide-react)
-- **Routing:** [React Router DOM](https://reactrouter.com/)
+```sh
+npm ci
+npm run dev
+```
 
-## Getting Started
+Open the address Vite prints, usually [localhost:5173](http://localhost:5173). Resize the browser to compare the desktop and mobile layouts with the design.
 
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/YOUR_USERNAME/Betternship-Homepage-Clone.git
-    cd Betternship-Homepage-Clone
-    ```
+Run `npm run build` to create a production build in `dist`. Use `npm run preview` to check the build locally and `npm run lint` to run ESLint.
 
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    ```
+## License
 
-3.  **Run the development server:**
-    ```bash
-    npm run dev
-    ```
+[MIT License](LICENSE)
